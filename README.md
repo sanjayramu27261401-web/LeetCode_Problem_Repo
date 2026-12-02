@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0088-merge-sorted-array) |
@@ -78,4 +79,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0566-reshape-the-matrix](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0566-reshape-the-matrix) |
+## Math
+|  |
+| ------- |
+| [0066-plus-one](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0066-plus-one) |
 <!---LeetCode Topics End-->
