@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0367-valid-perfect-square](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0367-valid-perfect-square) |
 | [0704-binary-search](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0704-binary-search) |
 ## Hash Table
 |  |
@@ -89,4 +90,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0066-plus-one) |
+| [0367-valid-perfect-square](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0367-valid-perfect-square) |
 <!---LeetCode Topics End-->
