@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0217-contains-duplicate) |
 | [0228-summary-ranges](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0228-summary-ranges) |
+| [0268-missing-number](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0414-third-maximum-number) |
 | [0506-relative-ranks](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0506-relative-ranks) |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0414-third-maximum-number) |
 | [0506-relative-ranks](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0506-relative-ranks) |
 ## Heap (Priority Queue)
@@ -54,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0268-missing-number](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0367-valid-perfect-square) |
 | [0704-binary-search](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0704-binary-search) |
 ## Hash Table
@@ -62,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0268-missing-number) |
 ## String
 |  |
 | ------- |
@@ -91,5 +95,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0066-plus-one) |
+| [0268-missing-number](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0367-valid-perfect-square) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
