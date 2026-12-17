@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0268-missing-number) |
+| [0338-counting-bits](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0338-counting-bits) |
 ## Greedy
 |  |
 | ------- |
@@ -113,4 +114,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0561-array-partition) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0338-counting-bits](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0338-counting-bits) |
 <!---LeetCode Topics End-->
