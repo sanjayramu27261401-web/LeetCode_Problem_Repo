@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0506-relative-ranks](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0506-relative-ranks) |
 | [0561-array-partition](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0561-array-partition) |
 | [0566-reshape-the-matrix](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0566-reshape-the-matrix) |
+| [0575-distribute-candies](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0575-distribute-candies) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0704-binary-search](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0704-binary-search) |
 ## Sorting
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0268-missing-number) |
+| [0575-distribute-candies](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0575-distribute-candies) |
 ## String
 |  |
 | ------- |
