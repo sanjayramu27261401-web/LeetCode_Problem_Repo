@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 |  |
 | ------- |
+| [0182-duplicate-emails](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0182-duplicate-emails) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
 ## Array
 |  |
