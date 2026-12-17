@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0066-plus-one) |
+| [0263-ugly-number](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0367-valid-perfect-square) |
 ## Bit Manipulation
