@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0264-ugly-number-ii](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0264-ugly-number-ii) |
 | [0506-relative-ranks](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0506-relative-ranks) |
 ## Two Pointers
 |  |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0242-valid-anagram) |
+| [0264-ugly-number-ii](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0268-missing-number) |
 | [0575-distribute-candies](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0575-distribute-candies) |
 ## String
@@ -103,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0066-plus-one](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0066-plus-one) |
 | [0263-ugly-number](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0263-ugly-number) |
+| [0264-ugly-number-ii](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0367-valid-perfect-square) |
 ## Bit Manipulation
@@ -121,5 +124,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0264-ugly-number-ii](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0264-ugly-number-ii) |
 | [0338-counting-bits](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0338-counting-bits) |
 <!---LeetCode Topics End-->
