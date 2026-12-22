@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0414-third-maximum-number) |
 | [0506-relative-ranks](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0506-relative-ranks) |
 | [0561-array-partition](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0561-array-partition) |
@@ -73,12 +74,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0242-valid-anagram) |
 | [0264-ugly-number-ii](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0389-find-the-difference) |
 | [0575-distribute-candies](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0575-distribute-candies) |
 ## String
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0242-valid-anagram) |
+| [0389-find-the-difference](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0389-find-the-difference) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -113,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0338-counting-bits) |
+| [0389-find-the-difference](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0389-find-the-difference) |
 ## Greedy
 |  |
 | ------- |
