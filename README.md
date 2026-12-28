@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0217-contains-duplicate) |
 | [0228-summary-ranges](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0228-summary-ranges) |
+| [0238-product-of-array-except-self](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0283-move-zeroes) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
@@ -146,4 +147,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0387-first-unique-character-in-a-string) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
