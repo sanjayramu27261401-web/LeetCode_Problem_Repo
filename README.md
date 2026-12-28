@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0268-missing-number](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0367-valid-perfect-square) |
+| [0374-guess-number-higher-or-lower](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0374-guess-number-higher-or-lower) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0704-binary-search](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0704-binary-search) |
 ## Hash Table
@@ -153,4 +154,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0238-product-of-array-except-self) |
+## Interactive
+|  |
+| ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
