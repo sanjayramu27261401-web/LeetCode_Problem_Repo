@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0283-move-zeroes) |
+| [0345-reverse-vowels-of-a-string](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0345-reverse-vowels-of-a-string) |
 ## Quicksort
 |  |
 | ------- |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0125-valid-palindrome](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0242-valid-anagram) |
+| [0345-reverse-vowels-of-a-string](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0409-longest-palindrome) |
