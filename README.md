@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0674-longest-continuous-increasing-subsequence](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0704-binary-search](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0704-binary-search) |
 | [1572-matrix-diagonal-sum](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/1572-matrix-diagonal-sum) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Sorting
 |  |
 | ------- |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0409-longest-palindrome) |
 | [0575-distribute-candies](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0575-distribute-candies) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/2053-kth-distinct-string-in-an-array) |
 ## String
 |  |
 | ------- |
@@ -95,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0409-longest-palindrome) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -104,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0387-first-unique-character-in-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
