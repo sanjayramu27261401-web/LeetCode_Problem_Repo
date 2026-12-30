@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0409-longest-palindrome) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/2053-kth-distinct-string-in-an-array) |
+| [3894-traffic-signal-color](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0566-reshape-the-matrix](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0566-reshape-the-matrix) |
+| [3894-traffic-signal-color](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -130,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0264-ugly-number-ii](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/0367-valid-perfect-square) |
+| [3894-traffic-signal-color](https://github.com/sanjayramu27261401-web/LeetCode_Problem_Repo/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
